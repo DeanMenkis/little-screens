@@ -295,7 +295,7 @@
   }
 
   // ── Clock cards ────────────────────────────────────────────────────────
-  var MODE_LABEL = { TIME: 'showing the time', GIF: 'showing a GIF', MESSAGE: 'showing a message', SPOTIFY: 'showing Spotify', CLAUDE: 'showing Claude' };
+  var MODE_LABEL = { TIME: 'showing the time', GIF: 'showing a GIF', MESSAGE: 'showing a message' };
 
   function describe(d) {
     if (!d) return 'waiting for it…';
